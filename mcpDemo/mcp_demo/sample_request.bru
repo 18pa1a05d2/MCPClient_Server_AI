@@ -1,0 +1,20 @@
+meta {
+  name: sample_request
+  type: http
+  seq: 1
+}
+
+get {
+  url: http://localhost:8083/api/chat?question=list the file and their content
+  body: none
+  auth: inherit
+}
+
+params:query {
+  question: list the file and their content
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
